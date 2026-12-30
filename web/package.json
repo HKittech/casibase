@@ -28,7 +28,7 @@
     "rc-bullets": "^1.5.16",
     "react": "^18.2.0",
     "react-codemirror2": "^7.2.1",
-    "react-device-detect": "1.17.0",
+    "react-device-detect": "2.2.2",
     "react-dom": "^18.2.0",
     "react-file-viewer": "^1.2.1",
     "react-force-graph-2d": "^1.23.8",
